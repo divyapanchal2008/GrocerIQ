@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Backups and temporary files
+*.bak
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# Instance folders & local state
+instance/
+backend/instance/*.bak
+
+# Large ML model cache (preserve .gitkeep)
+ml_pipeline/models/*.pkl
+!ml_pipeline/models/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
