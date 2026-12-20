@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="760" viewBox="0 0 1060 760" style="background:#ffffff;font-family:'Segoe UI', Arial, sans-serif;">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+  </marker>
+  <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.08"/>
+  </filter>
+</defs>
+
+<!-- Title Bar -->
+<rect x="18" y="14" width="1024" height="42" rx="6" fill="#0F294A"/>
+<text x="530" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">GROCERIQ — DUAL-MODE LAYERED SYSTEM ARCHITECTURE</text>
+
+<!-- LAYER 1: USERS -->
+<rect x="26" y="72" width="1008" height="104" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.6"/>
+<rect x="330" y="61" width="400" height="22" rx="11" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.2"/>
+<text x="530" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">1. USER LAYER (ROLE-BASED ACCESS IN WEB BROWSER)</text>
+
+<rect x="52" y="102" width="215" height="58" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="159.5" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Administrator</text>
+<text x="159.5" y="145" text-anchor="middle" font-size="10.5" fill="#334155">Staff CRUD, ML Retrain, Audit</text>
+
+<rect x="295" y="102" width="215" height="58" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="402.5" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Store Manager</text>
+<text x="402.5" y="145" text-anchor="middle" font-size="10.5" fill="#334155">POs, Suppliers, Forecasts</text>
+
+<rect x="540" y="102" width="215" height="58" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="647.5" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Cashier</text>
+<text x="647.5" y="145" text-anchor="middle" font-size="10.5" fill="#334155">POS Billing &amp; Tax Invoices</text>
+
+<rect x="785" y="102" width="222" height="58" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="896" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">Stock Clerk</text>
+<text x="896" y="145" text-anchor="middle" font-size="10.5" fill="#334155">Goods Inward &amp; Adjustments</text>
+
+<!-- LAYER 2: PRESENTATION -->
+<rect x="26" y="206" width="1008" height="106" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.6"/>
+<rect x="330" y="195" width="400" height="22" rx="11" fill="#D1FAE5" stroke="#34D399" stroke-width="1.2"/>
+<text x="530" y="210" text-anchor="middle" font-size="11.5" font-weight="700" fill="#065F46">2. PRESENTATION LAYER (frontend/ — SHARED SPA)</text>
+
+<rect x="52" y="234" width="445" height="62" rx="7" fill="#D1FAE5" stroke="#059669" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="274.5" y="258" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">index.html + css/styles.css + auth.js + app.js</text>
+<text x="274.5" y="277" text-anchor="middle" font-size="10.8" fill="#334155">Dark Glassmorphic SPA Shell, Role Sidebar, Modals &amp; Receipt Print CSS</text>
+
+<rect x="525" y="234" width="482" height="62" rx="7" fill="#D1FAE5" stroke="#059669" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="766" y="258" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">10 Page Controllers + charts.js (Chart.js 4.4.0)</text>
+<text x="766" y="277" text-anchor="middle" font-size="10.8" fill="#334155">Dashboard, Inventory, Sales/POS, Products, Suppliers, Procurement, ML, Alerts, Audit, Users</text>
+
+<!-- Arrows Layer 1 -> Layer 2 (routed cleanly outside centered pill) -->
+<line x1="159.5" y1="160" x2="210" y2="232" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="350" y1="160" x2="315" y2="232" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="710" y1="160" x2="735" y2="232" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="896" y1="160" x2="850" y2="232" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+<!-- LAYER 3: DUAL APPLICATION & ML LAYER -->
+<rect x="26" y="354" width="1008" height="198" rx="10" fill="#FEFCE8" stroke="#FDE047" stroke-width="1.6"/>
+<rect x="305" y="343" width="450" height="22" rx="11" fill="#FEF9C3" stroke="#EAB308" stroke-width="1.2"/>
+<text x="530" y="358" text-anchor="middle" font-size="11.5" font-weight="700" fill="#854D0E">3. DUAL APPLICATION &amp; PREDICTIVE ANALYTICS LAYER</text>
+
+<!-- Vertical dashed divider between Mode A and Mode B -->
+<line x1="530" y1="378" x2="530" y2="720" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+
+<!-- Mode A Box -->
+<rect x="48" y="384" width="462" height="150" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8" filter="url(#shadow)"/>
+<rect x="48" y="384" width="462" height="30" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+<text x="279" y="404" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400E">MODE A: Zero-Backend Static SPA Engine (Offline / Cloud)</text>
+
+<rect x="66" y="426" width="205" height="44" rx="5" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.3"/>
+<text x="168.5" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">api.js (Client Router)</text>
+<text x="168.5" y="461" text-anchor="middle" font-size="10" fill="#475569">REST Endpoints &amp; RBAC Guards</text>
+
+<rect x="287" y="426" width="205" height="44" rx="5" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.3"/>
+<text x="389.5" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">db.js (GrocerIQ_DB)</text>
+<text x="389.5" y="461" text-anchor="middle" font-size="10" fill="#475569">In-Memory Store + Delta Sync</text>
+
+<rect x="66" y="478" width="426" height="44" rx="5" fill="#FFFFFF" stroke="#CA8A04" stroke-width="1.3"/>
+<text x="279" y="497" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">ml_engine.js (GrocerIQ_ML — In-Browser Analytics)</text>
+<text x="279" y="513" text-anchor="middle" font-size="10" fill="#475569">Ridge Regression Solver, 7/14/30d Forecasts, Feature Vector &amp; Reorder Matrix</text>
+
+<!-- Mode B Box -->
+<rect x="550" y="384" width="462" height="150" rx="8" fill="#F0FDF4" stroke="#0D9488" stroke-width="1.8" filter="url(#shadow)"/>
+<rect x="550" y="384" width="462" height="30" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4"/>
+<text x="781" y="404" text-anchor="middle" font-size="12.5" font-weight="700" fill="#115E59">MODE B: Python Flask Server + ML Pipeline (backend/ &amp; ml_pipeline/)</text>
+
+<rect x="568" y="426" width="205" height="44" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3"/>
+<text x="670.5" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">app.py (10 Flask Blueprints)</text>
+<text x="670.5" y="461" text-anchor="middle" font-size="10" fill="#475569">REST API + SQLAlchemy ORM</text>
+
+<rect x="789" y="426" width="205" height="44" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3"/>
+<text x="891.5" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">Auth &amp; RBAC Security</text>
+<text x="891.5" y="461" text-anchor="middle" font-size="10" fill="#475569">bcrypt + HS256 JWT + @role_required</text>
+
+<rect x="568" y="478" width="426" height="44" rx="5" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3"/>
+<text x="781" y="497" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">ml_pipeline/ (scikit-learn + pandas + joblib)</text>
+<text x="781" y="513" text-anchor="middle" font-size="10" fill="#475569">feature_engineering.py (20 Features), train_model.py (RF/GB/LR), predict.py, evaluate.py</text>
+
+<!-- Arrows Layer 2 -> Layer 3 (routed cleanly outside centered pill) -->
+<line x1="255" y1="296" x2="255" y2="382" stroke="#B45309" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+<rect x="175" y="319" width="160" height="18" rx="4" fill="#FFFFFF"/>
+<text x="255" y="332" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">run_local.py / Static SPA</text>
+
+<line x1="805" y1="296" x2="805" y2="382" stroke="#0D9488" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+<rect x="730" y="319" width="150" height="18" rx="4" fill="#FFFFFF"/>
+<text x="805" y="332" text-anchor="middle" font-size="10.5" font-weight="700" fill="#115E59">HTTP /api/* (Port 5000)</text>
+
+<!-- LAYER 4: DATA & MODEL STORAGE -->
+<rect x="26" y="592" width="1008" height="148" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.6"/>
+<rect x="315" y="581" width="430" height="22" rx="11" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.2"/>
+<text x="530" y="596" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4C1D95">4. DATA PERSISTENCE &amp; ML ARTIFACT STORAGE LAYER</text>
+
+<rect x="48" y="622" width="220" height="98" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="158" y="647" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">initial_data.js</text>
+<text x="158" y="666" text-anchor="middle" font-size="10.5" fill="#334155">Pre-Bundled 2-Yr Baseline</text>
+<text x="158" y="683" text-anchor="middle" font-size="10.5" fill="#334155">80 Products, 4,462 Bills</text>
+<text x="158" y="700" text-anchor="middle" font-size="10.5" fill="#334155">12,632 Items, 13,049 Logs</text>
+
+<rect x="288" y="622" width="222" height="98" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="399" y="647" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Browser localStorage</text>
+<text x="399" y="666" text-anchor="middle" font-size="10.5" fill="#334155">groceriq_mutations_v2</text>
+<text x="399" y="683" text-anchor="middle" font-size="10.5" fill="#334155">Inserts, Updates, Deletes</text>
+<text x="399" y="700" text-anchor="middle" font-size="10.5" fill="#334155">1-Click Reset to Baseline</text>
+
+<rect x="550" y="622" width="222" height="98" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="661" y="647" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">SQLite Relational DB</text>
+<text x="661" y="666" text-anchor="middle" font-size="10.5" fill="#334155">grocery_inventory.db</text>
+<text x="661" y="683" text-anchor="middle" font-size="10.5" fill="#334155">19 Normalized Tables</text>
+<text x="661" y="700" text-anchor="middle" font-size="10.5" fill="#334155">(database/schema.sql)</text>
+
+<rect x="790" y="622" width="222" height="98" rx="7" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="901" y="647" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Dataset &amp; .pkl Models</text>
+<text x="901" y="666" text-anchor="middle" font-size="10.5" fill="#334155">grocery_demand_features_train.csv</text>
+<text x="901" y="683" text-anchor="middle" font-size="10.5" fill="#334155">(57,684 Rows, 20 Features)</text>
+<text x="901" y="700" text-anchor="middle" font-size="10.5" fill="#334155">model_random_forest_af1c4c4f.pkl</text>
+
+<!-- Arrows Layer 3 -> Layer 4 (all clear of centered pill x=315..745) -->
+<line x1="158" y1="534" x2="158" y2="620" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="312" y1="534" x2="312" y2="620" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="748" y1="534" x2="748" y2="620" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="901" y1="534" x2="901" y2="620" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+<!-- Cross-link between SQLite DB and Dataset/Models -->
+<line x1="772" y1="671" x2="788" y2="671" stroke="#334155" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arr)"/>
+</svg>

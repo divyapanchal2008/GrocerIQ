@@ -1,0 +1,81 @@
+product_id,product_name,sku,barcode,category_name,selling_price,cost_price,current_stock,reorder_level
+1,Tata Sampann Toor Dal 1kg,SKU-IN-001,8903746317213,Dal & Pulses,169.0,135.0,39,15
+2,Fortune Unpolished Moong Dal 1kg,SKU-IN-002,8908479902459,Dal & Pulses,139.0,112.0,39,15
+3,24 Mantra Organic Chana Dal 1kg,SKU-IN-003,8901958682846,Dal & Pulses,115.0,88.0,71,12
+4,Tata Sampann Urad Dal White 1kg,SKU-IN-004,8903342331444,Dal & Pulses,175.0,140.0,13,10
+5,Rajdhani Masoor Dal 1kg,SKU-IN-005,8902812140441,Dal & Pulses,109.0,84.0,85,15
+6,Catch Premium Kabuli Chana 1kg,SKU-IN-006,8901402418010,Dal & Pulses,155.0,125.0,29,10
+7,India Gate Basmati Rice Classic 5kg,SKU-IN-007,8909703905715,Rice & Grains,609.0,490.0,66,20
+8,Daawat Rozana Super Basmati 5kg,SKU-IN-008,8902801823908,Rice & Grains,375.0,295.0,72,15
+9,Fortune Everyday Basmati Rice 1kg,SKU-IN-009,8907825844140,Rice & Grains,85.0,68.0,94,25
+10,BB Royal Sona Masoori Raw Rice 5kg,SKU-IN-010,8907110082321,Rice & Grains,305.0,240.0,57,15
+11,Rajdhani Thick Poha 1kg,SKU-IN-011,8901667779376,Rice & Grains,59.0,45.0,69,20
+12,Aashirvaad Shudh Chakki Atta 5kg,SKU-IN-012,8908574149614,Atta & Flours,249.0,205.0,72,20
+13,Fortune Chakki Fresh Atta 5kg,SKU-IN-013,8905693307665,Atta & Flours,229.0,189.0,29,20
+14,Rajdhani Besan (Gram Flour) 1kg,SKU-IN-014,8909776552803,Atta & Flours,92.0,72.0,50,15
+15,Fortune Maida (Refined Flour) 1kg,SKU-IN-015,8903303082117,Atta & Flours,47.0,36.0,73,15
+16,Rajdhani Sooji (Semolina) 1kg,SKU-IN-016,8902625792787,Atta & Flours,52.0,40.0,26,15
+17,Fortune Sunlite Sunflower Oil 1L,SKU-IN-017,8901298737106,Edible Oils & Ghee,149.0,120.0,98,25
+18,Fortune Kachi Ghani Mustard Oil 1L,SKU-IN-018,8905728765136,Edible Oils & Ghee,163.0,132.0,51,20
+19,Emami Healthy & Tasty Mustard Oil 1L,SKU-IN-019,8908877444318,Edible Oils & Ghee,155.0,126.0,25,15
+20,Saffola Gold Pro Healthy Oil 1L,SKU-IN-020,8906884882440,Edible Oils & Ghee,189.0,158.0,64,20
+21,Amul Cow Ghee 500ml Jar,SKU-IN-021,8908173347748,Edible Oils & Ghee,299.0,255.0,40,10
+22,Everest Garam Masala 100g,SKU-IN-022,8904131575764,Spices & Masalas,72.0,52.0,28,20
+23,MDH Chana Masala 100g,SKU-IN-023,8907280359794,Spices & Masalas,65.0,47.0,74,15
+24,Catch Turmeric Powder 200g,SKU-IN-024,8903392080953,Spices & Masalas,55.0,38.0,49,20
+25,Everest Kashmiri Red Chilli 100g,SKU-IN-025,8904332894265,Spices & Masalas,89.0,65.0,34,15
+26,Tata Sampann Coriander Powder 200g,SKU-IN-026,8904529615275,Spices & Masalas,69.0,50.0,18,15
+27,Catch Cumin (Jeera) Seeds 100g,SKU-IN-027,8906649827836,Spices & Masalas,85.0,62.0,31,12
+28,Uttam Premium Sugar 1kg,SKU-IN-028,8901284277889,"Sugar, Salt & Jaggery",48.0,39.0,176,30
+29,Tata Salt 1kg,SKU-IN-029,8902351531223,"Sugar, Salt & Jaggery",28.0,22.0,54,35
+30,Tata Rock Salt 1kg,SKU-IN-030,8902970753705,"Sugar, Salt & Jaggery",32.0,25.0,20,15
+31,Miltop Organic Jaggery Powder 1kg,SKU-IN-031,8901599707677,"Sugar, Salt & Jaggery",119.0,92.0,20,8
+32,Tata Tea Premium 500g,SKU-IN-032,8907801222128,"Tea, Coffee & Beverages",265.0,218.0,46,15
+33,Red Label Natural Care Tea 500g,SKU-IN-033,8905284391408,"Tea, Coffee & Beverages",285.0,235.0,21,12
+34,Nescafe Classic Coffee 100g Jar,SKU-IN-034,8903119634399,"Tea, Coffee & Beverages",345.0,280.0,34,10
+35,Bru Instant Coffee 50g Pouch,SKU-IN-035,8904698408854,"Tea, Coffee & Beverages",115.0,88.0,17,15
+36,Tang Orange Instant Drink 500g,SKU-IN-036,8903694860228,"Tea, Coffee & Beverages",199.0,162.0,42,10
+37,Tropicana Mixed Fruit Juice 1L,SKU-IN-037,8903561557300,"Tea, Coffee & Beverages",115.0,88.0,51,12
+38,Amul Taaza Toned Milk 1L Pouch,SKU-IN-038,8909573276057,Dairy & Refrigerated,54.0,47.0,132,40
+39,Amul Gold Full Cream Milk 1L,SKU-IN-039,8905047709743,Dairy & Refrigerated,68.0,58.0,104,30
+40,Mother Dairy Curd 400g Cup,SKU-IN-040,8904095476665,Dairy & Refrigerated,35.0,28.0,30,25
+41,Amul Butter 500g Carton,SKU-IN-041,8908519962896,Dairy & Refrigerated,275.0,235.0,18,10
+42,Britannia Cheese Slices 10 Pack,SKU-IN-042,8905774080233,Dairy & Refrigerated,165.0,130.0,31,8
+43,Amul Paneer 200g Block,SKU-IN-043,8905974249674,Dairy & Refrigerated,90.0,72.0,41,15
+44,Parle-G Gold Biscuits 1kg Pack,SKU-IN-044,8904919706735,Biscuits & Snacks,95.0,75.0,68,25
+45,Britannia Good Day Cashew 600g,SKU-IN-045,8903615507143,Biscuits & Snacks,165.0,128.0,56,15
+46,Haldiram Aloo Bhujia 400g,SKU-IN-046,8904944899549,Biscuits & Snacks,125.0,95.0,49,12
+47,Lay's Classic Salted Chips 90g,SKU-IN-047,8906687206971,Biscuits & Snacks,30.0,22.0,111,30
+48,Kurkure Masala Munch 90g,SKU-IN-048,8908760038701,Biscuits & Snacks,20.0,14.0,58,35
+49,Oreo Original Cream Biscuits 300g,SKU-IN-049,8901248786714,Biscuits & Snacks,55.0,42.0,72,18
+50,Surf Excel Easy Wash Powder 1.5kg,SKU-IN-050,8901338258951,Soaps & Detergents,189.0,148.0,21,12
+51,Vim Dishwash Bar 600g (3-pack),SKU-IN-051,8904504793184,Soaps & Detergents,55.0,42.0,64,18
+52,Harpic Powerplus Toilet Cleaner 1L,SKU-IN-052,8901540137296,Soaps & Detergents,139.0,108.0,23,10
+53,Lizol Disinfectant Surface 975ml,SKU-IN-053,8906004182187,Soaps & Detergents,199.0,155.0,13,8
+54,Dettol Soap 125g (Pack of 3),SKU-IN-054,8905141907136,Soaps & Detergents,149.0,115.0,52,12
+55,Colgate MaxFresh Toothpaste 150g,SKU-IN-055,8903962958940,Personal Care,99.0,75.0,74,15
+56,Head & Shoulders Shampoo 340ml,SKU-IN-056,8906633778586,Personal Care,349.0,275.0,29,6
+57,Dove Cream Bar Soap 100g,SKU-IN-057,8908086172302,Personal Care,52.0,38.0,21,15
+58,Parachute Coconut Oil 200ml,SKU-IN-058,8902939118223,Personal Care,95.0,72.0,37,12
+59,Dettol Hand Wash Pump 200ml,SKU-IN-059,8901965067727,Personal Care,99.0,75.0,19,10
+60,Happilo Premium Almonds 200g,SKU-IN-060,8909680276057,Dry Fruits & Nuts,219.0,175.0,21,8
+61,Nutraj Cashews W320 200g,SKU-IN-061,8903527331058,Dry Fruits & Nuts,245.0,198.0,22,6
+62,Miltop Premium Raisins 250g,SKU-IN-062,8909894847574,Dry Fruits & Nuts,125.0,95.0,27,8
+63,Happilo Pista Salted 200g,SKU-IN-063,8901983297492,Dry Fruits & Nuts,285.0,230.0,14,5
+64,Nutraj California Walnuts 200g,SKU-IN-064,8908987073217,Dry Fruits & Nuts,310.0,245.0,27,6
+65,Maggi 2-Min Masala Noodles 12-pk,SKU-IN-065,8903208283728,Noodles & Instant Food,144.0,112.0,44,20
+66,Yippee Noodles Magic Masala 6-pk,SKU-IN-066,8908168204967,Noodles & Instant Food,72.0,55.0,43,15
+67,MTR Ready to Eat Dal Fry 300g,SKU-IN-067,8903315992115,Noodles & Instant Food,89.0,68.0,30,10
+68,Knorr Classic Tomato Soup 53g,SKU-IN-068,8907769777475,Noodles & Instant Food,42.0,30.0,42,12
+69,Top Ramen Curry Noodles 4-pk,SKU-IN-069,8908664882079,Noodles & Instant Food,48.0,35.0,61,15
+70,Kissan Fresh Tomato Ketchup 950g,SKU-IN-070,8902748309234,"Sauces, Pickles & Jams",155.0,118.0,19,10
+71,Maggi Hot & Sweet Sauce 500g,SKU-IN-071,8907146318035,"Sauces, Pickles & Jams",109.0,82.0,11,8
+72,Mother's Recipe Mixed Pickle 500g,SKU-IN-072,8907060638140,"Sauces, Pickles & Jams",115.0,88.0,20,8
+73,Kissan Mixed Fruit Jam 500g,SKU-IN-073,8901422701550,"Sauces, Pickles & Jams",149.0,115.0,21,8
+74,Ching's Secret Schezwan Chutney 250g,SKU-IN-074,8908422620843,"Sauces, Pickles & Jams",85.0,64.0,46,12
+75,Pampers Active Baby Diapers M-76,SKU-IN-075,8902067970820,Baby & Household,1099.0,895.0,6,5
+76,Johnson's Baby Soap 150g (3-pk),SKU-IN-076,8907598297060,Baby & Household,195.0,155.0,17,6
+77,Godrej aer Twist Room Freshener,SKU-IN-077,8902811967841,Baby & Household,99.0,72.0,22,8
+78,Good Knight Gold Flash Refill,SKU-IN-078,8902986972437,Baby & Household,85.0,62.0,29,10
+79,Scotch-Brite Scrub Pad (3-pk),SKU-IN-079,8903363629219,Baby & Household,65.0,48.0,24,10
+80,Dettol Antiseptic Liquid 550ml,SKU-IN-080,8902015242176,Baby & Household,215.0,172.0,23,8

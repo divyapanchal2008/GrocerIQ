@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" style="background:#ffffff;font-family:'Segoe UI', Arial, sans-serif;">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+    <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.08"/>
+  </filter>
+</defs>
+<title>Figure 5.1: Exploratory Data Analysis</title>
+
+<rect x="16" y="14" width="1048" height="36" rx="6" fill="#1E3A5F"/>
+<text x="540" y="37" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">EXPLORATORY DATA ANALYSIS (2-YEAR GROCERY DATASET)</text>
+<rect x="24" y="66" width="370" height="332" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="209" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Top 5 Categories by Revenue (INR)</text>
+<rect x="62" y="153.7" width="38" height="196.3" rx="4" fill="#0EA5E9"/>
+<text x="81" y="146.7" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E293B">365.3k</text>
+<text x="81" y="368" text-anchor="middle" font-size="10.5" fill="#334155">Dairy</text>
+<rect x="124" y="174.9" width="38" height="175.1" rx="4" fill="#10B981"/>
+<text x="143" y="167.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E293B">325.7k</text>
+<text x="143" y="368" text-anchor="middle" font-size="10.5" fill="#334155">Rice</text>
+<rect x="186" y="184.9" width="38" height="165.1" rx="4" fill="#8B5CF6"/>
+<text x="205" y="177.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E293B">307.1k</text>
+<text x="205" y="368" text-anchor="middle" font-size="10.5" fill="#334155">Oils</text>
+<rect x="248" y="202.9" width="38" height="147.1" rx="4" fill="#F59E0B"/>
+<text x="267" y="195.9" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E293B">273.6k</text>
+<text x="267" y="368" text-anchor="middle" font-size="10.5" fill="#334155">Tea/Cof</text>
+<rect x="310" y="213.5" width="38" height="136.5" rx="4" fill="#EC4899"/>
+<text x="329" y="206.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E293B">253.9k</text>
+<text x="329" y="368" text-anchor="middle" font-size="10.5" fill="#334155">Snacks</text>
+<line x1="46" y1="350" x2="375" y2="350" stroke="#64748B" stroke-width="1.3"/>
+<rect x="412" y="66" width="330" height="332" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="577" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Payment Channel Split (4,462 Bills)</text>
+<text x="430" y="151" font-size="11.5" font-weight="600" fill="#1E293B">UPI</text>
+<rect x="492" y="135" width="153.9" height="24" rx="4" fill="#10B981"/>
+<text x="653.9" y="151" font-size="10.5" font-weight="700" fill="#334155">1866 (41.8%)</text>
+<text x="430" y="211" font-size="11.5" font-weight="600" fill="#1E293B">Cash</text>
+<rect x="492" y="195" width="113.4" height="24" rx="4" fill="#3B82F6"/>
+<text x="613.4" y="211" font-size="10.5" font-weight="700" fill="#334155">1374 (30.8%)</text>
+<text x="430" y="271" font-size="11.5" font-weight="600" fill="#1E293B">Card</text>
+<rect x="492" y="255" width="67.6" height="24" rx="4" fill="#8B5CF6"/>
+<text x="567.6" y="271" font-size="10.5" font-weight="700" fill="#334155">819 (18.4%)</text>
+<text x="430" y="331" font-size="11.5" font-weight="600" fill="#1E293B">UPI QR</text>
+<rect x="492" y="315" width="33.2" height="24" rx="4" fill="#F59E0B"/>
+<text x="533.2" y="331" font-size="10.5" font-weight="700" fill="#334155">403 (9.0%)</text>
+<rect x="760" y="66" width="296" height="332" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="908" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Weekday vs. Weekend Surge (1.70x)</text>
+<rect x="815" y="235.1" width="64" height="106.9" rx="5" fill="#64748B"/>
+<text x="847" y="227.1" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">5.09 txns/d</text>
+<text x="847" y="362" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Weekday Avg</text>
+<text x="847" y="378" text-anchor="middle" font-size="10" fill="#475569">INR 3,297/d</text>
+<rect x="930" y="160.6" width="64" height="181.4" rx="5" fill="#0D9488"/>
+<text x="962" y="152.6" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">8.64 txns/d</text>
+<text x="962" y="362" text-anchor="middle" font-size="11" font-weight="600" fill="#1E293B">Weekend Avg</text>
+<text x="962" y="378" text-anchor="middle" font-size="10" fill="#475569">INR 5,516/d</text>
+<line x1="785" y1="342" x2="1032" y2="342" stroke="#64748B" stroke-width="1.3"/>
+</svg>

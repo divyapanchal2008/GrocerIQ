@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" style="background:#ffffff;font-family:'Georgia', 'Times New Roman', serif;">
+<defs>
+  <marker id="arr-dfd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2E5283"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="960" height="720" fill="#FFFFFF"/>
+
+<!-- Central Process Circle (Left) -->
+<circle cx="188" cy="348" r="106" fill="#ECF3FB" stroke="#2E5283" stroke-width="2"/>
+<text x="188" y="320" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">0</text>
+<text x="188" y="343" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">GrocerIQ Smart</text>
+<text x="188" y="365" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Inventory &amp; POS</text>
+<text x="188" y="387" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">System</text>
+
+<!-- External Entities (Right) -->
+<rect x="700" y="42" width="190" height="54" fill="#FCECD4" stroke="#B57A2E" stroke-width="1.8"/>
+<text x="795" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">Cashier</text>
+
+<rect x="700" y="218" width="190" height="54" fill="#FCECD4" stroke="#B57A2E" stroke-width="1.8"/>
+<text x="795" y="251" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">Stock Clerk</text>
+
+<rect x="700" y="410" width="190" height="54" fill="#FCECD4" stroke="#B57A2E" stroke-width="1.8"/>
+<text x="795" y="443" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">Store Manager</text>
+
+<rect x="700" y="596" width="190" height="54" fill="#FCECD4" stroke="#B57A2E" stroke-width="1.8"/>
+<text x="795" y="629" text-anchor="middle" font-size="16" font-weight="600" fill="#0F172A">Administrator</text>
+
+
+<!-- ==================== CURVED ARROWS & NON-OVERLAPPING LABELS ==================== -->
+
+<!-- 1. Circle <-> Cashier -->
+<path d="M 242 256 Q 430 34 696 56" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="456" y="40" text-anchor="middle" font-size="13.2" fill="#0F172A">DMart GST tax invoice,</text>
+<text x="456" y="58" text-anchor="middle" font-size="13.2" fill="#0F172A">receipt and bill history</text>
+
+<path d="M 700 84 Q 505 190 280 288" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="466" y="132" text-anchor="middle" font-size="13.2" fill="#0F172A">POS cart items,</text>
+<text x="466" y="150" text-anchor="middle" font-size="13.2" fill="#0F172A">quantities &amp; payment mode</text>
+
+<!-- 2. Circle <-> Stock Clerk -->
+<path d="M 290 318 Q 495 266 696 242" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="488" y="228" text-anchor="middle" font-size="13.2" fill="#0F172A">current shelf stock,</text>
+<text x="488" y="246" text-anchor="middle" font-size="13.2" fill="#0F172A">low-stock alerts &amp; logs</text>
+
+<path d="M 720 272 Q 535 385 294 342" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="515" y="302" text-anchor="middle" font-size="13.2" fill="#0F172A">goods inward (GRN),</text>
+<text x="515" y="320" text-anchor="middle" font-size="13.2" fill="#0F172A">stock adjustments &amp; PO receipts</text>
+
+<!-- 3. Circle <-> Store Manager -->
+<path d="M 290 380 Q 495 410 696 428" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="500" y="370" text-anchor="middle" font-size="13.2" fill="#0F172A">7/14/30-day demand forecasts,</text>
+<text x="500" y="388" text-anchor="middle" font-size="13.2" fill="#0F172A">reorder matrix &amp; sales analytics</text>
+
+<path d="M 722 464 Q 525 562 274 410" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="504" y="454" text-anchor="middle" font-size="13.2" fill="#0F172A">purchase orders, supplier</text>
+<text x="504" y="472" text-anchor="middle" font-size="13.2" fill="#0F172A">updates &amp; forecast requests</text>
+
+<!-- 4. Circle <-> Administrator -->
+<path d="M 254 432 Q 450 572 696 610" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="526" y="514" text-anchor="middle" font-size="13.2" fill="#0F172A">audit logs, staff directory,</text>
+<text x="526" y="532" text-anchor="middle" font-size="13.2" fill="#0F172A">ML accuracy metrics &amp; KPIs</text>
+
+<path d="M 745 650 Q 410 784 212 454" fill="none" stroke="#2E5283" stroke-width="1.7" marker-end="url(#arr-dfd)"/>
+<text x="488" y="608" text-anchor="middle" font-size="13.2" fill="#0F172A">staff CRUD, RBAC rules,</text>
+<text x="488" y="626" text-anchor="middle" font-size="13.2" fill="#0F172A">ML retrain &amp; store settings</text>
+</svg>
